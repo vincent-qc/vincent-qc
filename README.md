@@ -35,16 +35,16 @@ Feel free to reach out, I'm always open to meeting new people :)
 <!--START_SECTION:waka-->
 
 ```ocaml
-From: 04 June 2023 - To: 25 December 2026
+From: 04 June 2023 - To: 26 December 2026
 
-Total Time: 443 hrs 27 mins
+Total Time: 444 hrs 6 mins
 
-Python           201 hrs 50 mins       ██████████▒░░░░░░░░░░░░░░   40.84 %
-OCaml            154 hrs 35 mins       ███████▓░░░░░░░░░░░░░░░░░   31.28 %
-Other            50 hrs 46 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.27 %
-TeX              32 hrs 53 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.65 %
-Markdown         14 hrs 40 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.97 %
-JavaScript       6 hrs 54 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.40 %
+Python           201 hrs 53 mins       ██████████▒░░░░░░░░░░░░░░   40.75 %
+OCaml            154 hrs 35 mins       ███████▓░░░░░░░░░░░░░░░░░   31.20 %
+Other            51 hrs 22 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.37 %
+TeX              32 hrs 53 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.64 %
+Markdown         14 hrs 48 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.99 %
+JavaScript       7 hrs 11 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.45 %
 ```
 
 <!--END_SECTION:waka-->
