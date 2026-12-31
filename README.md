@@ -26,7 +26,7 @@ This summer, I worked at **OpenAI** on the integrity foundations team.
 
 Previously, I also worked as a software engineer at **Mercor**, where I built RL envs & frontier evals.
 
-I also started **EduBeyond**, where I developed AI Learning Management Systems. 
+I also started **EduBeyond**, where I developed Learning Management Systems. 
 
 Feel free to reach out, I'm always open to meeting new people :)
 
